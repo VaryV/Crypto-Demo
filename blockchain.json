@@ -1,0 +1,61 @@
+{
+    "chain": [
+        {
+            "index": 0,
+            "timestamp": "1762091103.9783475",
+            "changes": {},
+            "previous_hash": "0",
+            "hash": "692fa19039f7e526f1e72779ad8ebcc19285d04f0700743cb2eaa4353e5af7ce"
+        },
+        {
+            "index": 1,
+            "timestamp": "1762091203.550084",
+            "changes": {
+                "D:\\Varun\\PSG\\SEM 9\\TH\\sysmon - Copy.csv": "4e4695caeb5d38a6b0933ba43bd0fbc571b5472a7b9cfa63f59d2cf8a6e27793",
+                "D:\\Varun\\PSG\\SEM 9\\TH\\sysmon.csv": "4e4695caeb5d38a6b0933ba43bd0fbc571b5472a7b9cfa63f59d2cf8a6e27793",
+                "D:\\Varun\\PSG\\SEM 9\\TH\\tempCodeRunnerFile.py": "e8a81c1020db2ff8013a9a855daed313b33ff861cbab308136dd986eaf12d7b7",
+                "D:\\Varun\\PSG\\SEM 9\\TH\\TH lab test1_prelab.docx": "137d8ba0bc9db6f3dc9e24fbefeca39f8dc952b621ae6a0827eed9bba3a6461e",
+                "D:\\Varun\\PSG\\SEM 9\\TH\\th_code - Copy.py": "8e7fbe12840e810333dbe2a7776c92f4750b4c47e95fc2e541621a38e61c4e15",
+                "D:\\Varun\\PSG\\SEM 9\\TH\\th_code.py": "8e7fbe12840e810333dbe2a7776c92f4750b4c47e95fc2e541621a38e61c4e15",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 1 - Introduction to Software Patterns.pptx": "9d26de43e56d6140abb79d32ebe155d45b949d539b26ece3dd2709894e155d53",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.1 Singleton - Examples (1).pptx": "12da95166e80edf02e7b0bfbee7729b2a9380f0e122151a7f6883175e6144fb4",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.1 Singleton - Examples.pptx": "12da95166e80edf02e7b0bfbee7729b2a9380f0e122151a7f6883175e6144fb4",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.1 Singleton.pptx": "5366ba59a0faff7d3499a343c87d9f732f2873efddbf1a9a497e1aeb8d788058",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2  Abstract Factory.pptx": "73d19e0502c23703eceeb169bb8924e21c23db5e497217430b2e9c1682a14ff5",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.1 Adapter.pptx": "9882d7caaabee1f368fe6c8b30ba20da52ae733e29fdac2436ffc9cfd4637dc2",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.2 Bridge.pptx": "01e263881975d3158c0d6cdcea149cd83bbb0cc343ab20f13f2426670b0b90e2",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.3 Composite.pptx": "86ff9b1c643b438006d28c80c6d5bc7f6faf71f776f75438bfe70214f7043dab",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.4 Decorator.pptx": "d8857ad53ecaa59662b3c535ed7a3abbd40c30c4e54fa43145ce8160bedd38fe",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.5 Facade.pptx": "1fadf174e6a6abe68df25c089a10b82889395f31c2bcc095112c97828c48f698",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.6 Flyweight.pptx": "3f38d746baffca5559f8a65771834bf2638d79ba4fdfccc379200b0cc235d910",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.2.7 Proxy.pptx": "6faeae57fc8f37e5ad02f76523049f4797e6ba31a65957e708bfb2d1bbf13106",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3 Factory Method (1).pptx": "a1a25a5dda625b224d950d01a4510cdf859d19eaaf1a52d5b54fd90462353cbf",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3 Factory Method.pptx": "cd210b9cc76e0d55bc647769c6b1f8e77a706a8eda050a7fb077b4a0c2dfdb96",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.1 Command.pptx": "822bab0fae46fbf672c068f493ec04a87c8a014321f92a65c21a137b4a03495e",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.2 Interpreter.pptx": "8452f7f45463da28a7585676731bfdf971a651a3038b3ce9956a69ac21d4a410",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.3 Iterator.pptx": "07999765d747fb2836474c2812103074a0f96c579ddb6f2bdd55efdd4a3a5fd4",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.4 Mediator.pptx": "82e2dfd1d03c4157f70c2726bf2879555152237ecc7166bc8a340d8456b4f74c",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.5 Memento.pptx": "855e234b323a2914c405b47f231598ae1a52539e3fea44bdb7d27ff192342255",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.6 Observer.pptx": "a4123526aea74c7b754d757736bd356fd5b2da0ba7477f4c691e2c711189d4d4",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.7 State.pptx": "2004cce53d4471b5c65bc388a62f9ceab0cdf07061fa5bf420a60fb4c52a5218",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.3.8 Strategy.pptx": "f0429df96c6c3c61d5e240a6a8ee31133d848883c23d2d33614b616ef8500abe",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.4 Prototype.pptx": "1be49ac605af06073a0c67c94b994f59901abc8ea212df0a9a61697923530ea5",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\Unit 2.5 Builder.pptx": "0e5b75ba9c27a95b02ca334472d68c973bab79890c6fde0ab94ca58bdb7882ed",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 2.3.10 Visitor.pdf": "b93583cd254d9170c8957b9822faa6c6207464aa261729987eba5891f3d78965",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 2.3.11 Chain of responsibility.pdf": "3dcd758825a273aa48f24713e20f92aef6e2c578531268dd4f19d4eb479faa53",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 2.3.7 State.pdf": "d71219378da317f628cbdeaeec5e818d43b4e5afc42915092c87d44d03ad72d4",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 2.3.8 Strategy.pdf": "80b86113e618c0fa99f10ac5b137dda282dce27e6baeb32c96a0dad0106e2300",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 2.3.9 Template.pdf": "3aa589d7c0204a10cd53269114656ca6d6c1150b115557a3efa9e30e66dbdb50",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 3.1 Mud to Structure .pdf": "b65752e302286ba40c40cb190c7a173173eacd4e3e6cfb40b3645cea0a7f120e",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 3.2 Other Arch Patterns  - Copy.pdf": "ef20b5eba1ec29fe355d8f9fce9a0b0c41c05f7f02bc99182bb1be9099e7e016",
+                "D:\\Varun\\PSG\\SEM 9\\SP\\CA2\\Unit 3.2 Other Arch Patterns .pdf": "ef20b5eba1ec29fe355d8f9fce9a0b0c41c05f7f02bc99182bb1be9099e7e016"
+            },
+            "previous_hash": "692fa19039f7e526f1e72779ad8ebcc19285d04f0700743cb2eaa4353e5af7ce",
+            "hash": "29322befd2af48a33b393fa724ebab850879fb22653af7d4b39cfeda8bc3d618"
+        }
+    ],
+    "monitored_folders": [
+        "D:\\Varun\\PSG\\SEM 9\\TH",
+        "D:\\Varun\\PSG\\SEM 9\\SP"
+    ]
+}
